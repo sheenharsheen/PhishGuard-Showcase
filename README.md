@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ PhishGuard (v2.2.0)
+# 🛡️ PhishGuard
 
 ### A Multi-Format Phishing & Quishing Detection System
 
