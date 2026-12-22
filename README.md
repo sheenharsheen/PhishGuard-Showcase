@@ -11,7 +11,7 @@
 ![Frontend](https://img.shields.io/badge/Frontend-React%20Native%20%7C%20Expo-183B32?style=for-the-badge)
 ![Tests](https://img.shields.io/badge/Tests-102%2F102%20Unit%20%7C%2022%2F22%20E2E-10B981?style=for-the-badge)
 
-> **Note:** This repository is a **public project showcase** containing documentation, architecture overview, real app screenshots, poster, presentation, and project report. The source code is intentionally kept in a **private repository**.
+> **Note:** This repository is a **public project showcase** containing documentation, architecture overview, poster preview, and real app screenshots. The source code is intentionally kept in a **private repository**.
 
 </div>
 
@@ -97,23 +97,3 @@ Phishing has evolved beyond spoofed emails into coordinated multi-vector attacks
 - **Backend & Security:** Python `3.10` · FastAPI · Uvicorn · Pydantic v2 · SQLite · `dnspython` · `tldextract` · OpenCV · `pypdf` · PyMuPDF · BeautifulSoup4 · `openpyxl` · `oletools` · Google OAuth 2.0 (PKCE)
 - **Machine Learning:** `scikit-learn` · LightGBM · Pandas · NumPy · `joblib`
 
----
-
-## 📄 Project Documents
-
-- 📘 **[Capstone Project Report (PDF, 66 pages)](PhishGuard_Report.pdf)**
-- 🖼️ **[Project Poster (PDF)](PhishGuard_Poster.pdf)**
-- 📽️ **[Presentation Deck (PPTX, 24 slides)](PhishGuard_Presentation.pptx)**
-
----
-
-## 👥 Team — MCA Capstone Project (Group 22)
-
-**Thapar Institute of Engineering and Technology, Patiala (CSED)** · *December 2026*
-
-- **Deepkiran Kaur** (`2025010028`)
-- **Harsheen Kaur** (`2025010041`)
-- **Randeep Kaur** (`2025010081`)
-- **Rashmeet Kaur** (`2025010082`)
-
-**Faculty Mentor:** Dr. Gurpal Singh Chhabra, Assistant Professor, CSED
